@@ -87,7 +87,7 @@ export async function getUrl({id, user_id}) {
 
     if (error) {
         console.error(error.message)
-        throw new Error("Error Fetching Short Link");
+        throw new Error("Short Url not Found");
     }
 
     return data;
