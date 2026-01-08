@@ -20,7 +20,7 @@ function Auth() {
     },[isAuthenticated , loading])
  
 
-    return <div className="mt-20 flex flex-col items-center gap-10">
+    return <div className="mt-36 flex flex-col items-center gap-10">
         <h1 className="text-5xl font-extrabold">
             {searchParams.get("createNew")
                 ? "Hold up! Let's login first..."
